@@ -1,0 +1,24 @@
+/* KPSS Harita Avı — Maden ve Enerji (Faz 3: Doğrulanmış) */
+var mineralsData = {
+  label: 'Maden ve Enerji', description: 'Maden ve enerji kaynakları.',
+  subtopics: {
+    mineralsMain: { label: 'Madenler', description: 'KPSS\'de çıkan maden-il eşleştirmeleri.', features: [
+      { id: 'taskomuru', name: 'Taş Kömürü', topic: 'minerals', subtopic: 'mineralsMain', kind: 'point', region: 'Batı Karadeniz', x: 0.343, y: 0.169, note: 'SADECE Zonguldak havzası. Karbonifer yaşlı. Karabük ve Ereğli demir-çelik tesislerine yakın. Türkiye\'de yetersiz, ithal edilir.', type: 'minCoal', match: 'Tek kaynak: Zonguldak', difficulty: 'easy' },
+      { id: 'linyit', name: 'Linyit', topic: 'minerals', subtopic: 'mineralsMain', kind: 'point', region: 'Ege-İç Anadolu', x: 0.175, y: 0.547, note: 'Manisa-Soma, Muğla-Yatağan, Kütahya-Tavşanlı, Afyon-Elbistan. En çok çıkarılan maden. Termik santrallerde kullanılır.', type: 'minLignite', match: 'Termik santral yakıtı', difficulty: 'easy' },
+      { id: 'bor', name: 'Bor', topic: 'minerals', subtopic: 'mineralsMain', kind: 'point', region: 'Batı Anadolu', x: 0.275, y: 0.420, note: 'Eskişehir, Kütahya, Balıkesir, Bursa. Dünya bor rezervlerinin %73\'ü Türkiye\'de. Cam, seramik, deterjan sanayi.', type: 'minBor', match: 'Dünya 1. bor rezervi', difficulty: 'easy' },
+      { id: 'krom', name: 'Krom', topic: 'minerals', subtopic: 'mineralsMain', kind: 'point', region: 'Elazığ-Fethiye', x: 0.687, y: 0.545, note: 'Elazığ-Guleman, Fethiye, Mersin, Eskişehir. Paslanmaz çelik üretimi. Stratejik maden.', type: 'minChrome', match: 'Elazığ-Guleman', difficulty: 'medium' },
+      { id: 'demir', name: 'Demir', topic: 'minerals', subtopic: 'mineralsMain', kind: 'point', region: 'Sivas', x: 0.640, y: 0.420, note: 'Sivas-Divriği (en büyük yatağı), Malatya-Hekimhan. Karabük, İskenderun, Ereğli demir-çelik fabrikalarına gönderilir.', type: 'minIron', match: 'Divriği = en büyük', difficulty: 'medium' },
+      { id: 'petrol', name: 'Petrol', topic: 'minerals', subtopic: 'mineralsMain', kind: 'point', region: 'Güneydoğu Anadolu', x: 0.795, y: 0.609, note: 'Batman (ilk bulunan), Adıyaman, Siirt, Diyarbakır. TPAO işletir. Üretim yetersiz, büyük çoğunluk ithal.', type: 'minOil', match: 'Batman = ilk petrol', difficulty: 'easy' },
+      { id: 'bakir', name: 'Bakır', topic: 'minerals', subtopic: 'mineralsMain', kind: 'point', region: 'Doğu Karadeniz', x: 0.808, y: 0.198, note: 'Artvin-Murgul (en büyük), Kastamonu-Küre. Elektrik-elektronik sanayiinde kullanılır.', type: 'minCopper', match: 'Murgul = en büyük bakır', difficulty: 'hard' }
+    ]},
+    energyMain: { label: 'Enerji Kaynakları', description: 'Yenilenebilir ve yenilenemez enerji.', features: [
+      { id: 'hidroelektrik', name: 'Hidroelektrik', topic: 'minerals', subtopic: 'energyMain', kind: 'area', region: 'Fırat-Dicle Havzası', x: 0.740, y: 0.360, note: 'Fırat-Dicle havzası en yoğun alan. Atatürk, Keban, Karakaya barajları. Doğu Karadeniz eğim + yağış avantajı.', type: 'energyHydro', match: 'Eğim + su miktarı', difficulty: 'easy', polygonPoints: '620,120 800,100 950,150 880,260 740,290 620,230' },
+      { id: 'jeotermal', name: 'Jeotermal', topic: 'minerals', subtopic: 'energyMain', kind: 'area', region: 'Ege', x: 0.160, y: 0.560, note: 'Batı Anadolu fay-graben sistemi. Denizli, Aydın, Manisa. Sera ısıtma ve elektrik üretimi. Türkiye dünya 4. sırada.', type: 'energyGeo', match: 'Batı Anadolu fayları', difficulty: 'medium', polygonPoints: '60,250 130,220 220,240 270,290 230,340 140,350 60,310' },
+      { id: 'ruzgar', name: 'Rüzgar Enerjisi', topic: 'minerals', subtopic: 'energyMain', kind: 'point', region: 'Ege-Marmara', x: 0.110, y: 0.390, note: 'Bandırma, Çanakkale, İzmir çevresi. Boğaz ve geçit alanları. Ege kıyıları en verimli.', type: 'energyWind', match: 'Kıyı + geçit alanı', difficulty: 'medium' },
+      { id: 'gunes', name: 'Güneş Enerjisi', topic: 'minerals', subtopic: 'energyMain', kind: 'point', region: 'Güneydoğu Anadolu', x: 0.689, y: 0.761, note: 'GAP bölgesi en yüksek güneşlenme süresi. Şanlıurfa, Gaziantep. Güneş paneli santralleri artıyor.', type: 'energySolar', match: 'GAP = en yüksek güneş', difficulty: 'medium' }
+    ]},
+    mixed: { label: 'Karma Maden-Enerji', mixedFrom: ['mineralsMain', 'energyMain'], description: 'Karışık çalış.' }
+  }
+};
+var mineralsColors = { minCoal:[31,41,55], minLignite:[75,85,99], minBor:[37,99,235], minChrome:[107,114,128], minIron:[120,53,15], minOil:[15,23,42], minCopper:[180,83,9], energyHydro:[2,132,199], energyGeo:[220,38,38], energyWind:[56,189,248], energySolar:[250,204,21] };
+var mineralsLabels = { minCoal:'Maden', minLignite:'Maden', minBor:'Maden', minChrome:'Maden', minIron:'Maden', minOil:'Enerji kaynağı', minCopper:'Maden', energyHydro:'Enerji alanı', energyGeo:'Enerji alanı', energyWind:'Enerji kaynağı', energySolar:'Enerji kaynağı' };
